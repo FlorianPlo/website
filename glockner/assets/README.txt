@@ -12,7 +12,6 @@ the live page in the footer credits.
 | glacier.jpg  | Kitzsteinhorn with Schmiedinger glacier    | Wald1siedel         | CC BY-SA 3.0  |
 | road.jpg     | Großglockner Hochalpenstraße               | Ewald Gabardi       | CC BY-SA 3.0  |
 | alpine.jpg   | Pasterze glacier from Franz-Josefs-Höhe    | Hiroki Ogawa        | CC BY 3.0     |
-| panorama.jpg | Rauris valley alpine panorama              | bielyvlk            | CC BY-SA 3.0  |
 
 Race photos (from glocknerkoenig.com — official press images, used with credit):
 
@@ -29,7 +28,6 @@ Sources (Wikimedia Commons):
 - glacier:  https://commons.wikimedia.org/wiki/File:Kitzsteinhorn_with_Schmiedinger_glacier.JPG
 - road:     https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner-hochalpenstra%C3%9Fe5921.JPG
 - alpine:   https://commons.wikimedia.org/wiki/File:Pasterze_Glacier_2,369m_Franz_Josefs_H%C3%B6he_Austria_-_panoramio.jpg
-- panorama: https://commons.wikimedia.org/wiki/File:Gemeinde_Rauris,_5661,_Austria_-_panoramio_(3).jpg
 
 License texts:
 - CC BY 3.0:    https://creativecommons.org/licenses/by/3.0/
