@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumos</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://florianplo.com/lumos/">
+<meta property="og:title" content="Lumos">
+<meta property="og:description" content="Something to light up your day.">
+<meta property="og:image" content="https://florianplo.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;background:#000;overflow:hidden}
+body{display:flex;align-items:center;justify-content:center;cursor:pointer}
+video{width:100%;height:100%;max-width:100vw;max-height:100vh;object-fit:contain;display:block}
+.hint{
+  position:fixed;left:50%;bottom:24px;transform:translateX(-50%);
+  padding:10px 16px;border-radius:999px;
+  background:rgba(255,255,255,0.12);color:#fff;
+  font:500 14px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  pointer-events:none;opacity:0;transition:opacity .3s;
+}
+.hint.show{opacity:1}
+</style>
+</head>
+<body>
+<video id="v" src="video.mp4" autoplay loop playsinline preload="auto"></video>
+<div class="hint" id="hint">Tap for sound</div>
+<script>
+(function(){
+  var v = document.getElementById('v');
+  var hint = document.getElementById('hint');
+
+  function unmute(){
+    v.muted = false;
+    v.volume = 1;
+    v.play().catch(function(){});
+    hint.classList.remove('show');
+  }
+
+  // Try to start with sound. Most browsers block that until the visitor
+  // interacts, so fall back to muted autoplay and unmute on the first click.
+  v.muted = false;
+  v.play().catch(function(){
+    v.muted = true;
+    v.play().catch(function(){});
+    hint.classList.add('show');
+  });
+
+  ['pointerdown','keydown','touchstart'].forEach(function(ev){
+    window.addEventListener(ev, function(){ if (v.muted || v.paused) unmute(); }, {passive:true});
+  });
+})();
+</script>
+</body>
+</html>
